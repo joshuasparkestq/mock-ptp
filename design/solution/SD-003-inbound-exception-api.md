@@ -5,7 +5,7 @@ area: integrations
 fit: customise
 status: agreed
 requirements: [REQ-001, REQ-002]
-stories: []
+stories: [US-003]
 ---
 
 ## Design decision
@@ -40,3 +40,4 @@ Low. Everything sits in the scoped app. Re-run the app's ATF suite after each fa
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
+| 2026-12-03 | Stories linked: US-003 | /stories |

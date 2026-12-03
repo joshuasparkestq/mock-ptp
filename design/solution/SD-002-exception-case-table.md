@@ -5,7 +5,7 @@ area: data-model
 fit: customise
 status: agreed
 requirements: [REQ-001, REQ-002, REQ-003, REQ-011]
-stories: []
+stories: [US-002]
 ---
 
 ## Design decision
@@ -48,3 +48,4 @@ Low. Custom table in the app scope. Re-test forms and lists if Task changes in a
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
+| 2026-12-03 | Stories linked: US-002 | /stories |

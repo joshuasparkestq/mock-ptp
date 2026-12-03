@@ -5,7 +5,7 @@ area: experience
 fit: customise
 status: agreed
 requirements: [REQ-008, REQ-012]
-stories: []
+stories: [US-009, US-010]
 ---
 
 ## Design decision
@@ -39,3 +39,4 @@ Low. The widget is in the app scope. Re-test the page after portal or theme upgr
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
+| 2026-12-03 | Stories linked: US-009, US-010 | /stories |

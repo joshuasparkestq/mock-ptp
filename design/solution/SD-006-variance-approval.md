@@ -5,7 +5,7 @@ area: process
 fit: configure
 status: agreed
 requirements: [REQ-004]
-stories: []
+stories: [US-005, US-007]
 ---
 
 ## Design decision
@@ -40,3 +40,4 @@ None for configure.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
+| 2026-12-03 | Stories linked: US-005, US-007 | /stories |
