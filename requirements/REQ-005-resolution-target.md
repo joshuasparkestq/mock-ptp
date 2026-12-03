@@ -5,7 +5,7 @@ status: agreed
 priority: tbc
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:12:40
 decisions: []
-design: []
+design: [SD-007]
 ---
 
 ## Statement
@@ -28,3 +28,4 @@ Stated by the AP lead as the target, with a need to see what is ageing.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:12:40 |
+| 2026-12-03 | Design linked: SD-007 | /design |

@@ -5,7 +5,7 @@ status: agreed
 priority: must
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:18:45
 decisions: []
-design: []
+design: [SD-008, SD-010]
 ---
 
 ## Statement
@@ -26,3 +26,4 @@ Buyers live in email (00:18:45).
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:18:45 |
+| 2026-12-03 | Design linked: SD-008, SD-010 | /design |

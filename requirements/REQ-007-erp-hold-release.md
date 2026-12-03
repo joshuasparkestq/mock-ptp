@@ -5,7 +5,7 @@ status: agreed
 priority: tbc
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:15:30
 decisions: [DEC-002]
-design: []
+design: [SD-004]
 ---
 
 ## Statement
@@ -28,3 +28,4 @@ Holding an invoice means ServiceNow calls back into the ERP (00:15:30). Agreed a
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:15:30 |
+| 2026-12-03 | Design linked: SD-004 | /design |

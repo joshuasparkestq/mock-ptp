@@ -5,7 +5,7 @@ status: agreed
 priority: tbc
 source: inputs/manual/2026-12-09-email-ap-lead.md
 decisions: []
-design: []
+design: [SD-007, SD-008]
 ---
 
 ## Statement
@@ -29,3 +29,4 @@ Raised by the AP lead as a point missed in the workshop. It supports the three w
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-09 | Created | inputs/manual/2026-12-09-email-ap-lead.md |
+| 2026-12-03 | Design linked: SD-007, SD-008 | /design |

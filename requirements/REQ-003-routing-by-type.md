@@ -5,7 +5,7 @@ status: changed
 priority: tbc
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:09:02
 decisions: []
-design: []
+design: [SD-002, SD-005]
 ---
 
 ## Statement
@@ -32,3 +32,4 @@ Stated by the AP lead as the current ownership of each exception type. Services 
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:09:02 |
 | 2026-12-08 | Routing changed: added tax code mismatch to tax team | inputs/meetings/2026-12-08-ptp-follow-up.md#00:06:20 |
 | 2026-12-08 | Routing changed: old missing goods receipt to requester, new to buyer on a services purchase order | inputs/meetings/2026-12-08-ptp-follow-up.md#00:08:45 |
+| 2026-12-03 | Design linked: SD-002, SD-005 | /design |
