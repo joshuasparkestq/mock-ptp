@@ -5,7 +5,7 @@ area: reporting
 fit: configure
 status: agreed
 requirements: [REQ-011]
-stories: []
+stories: [US-013]
 ---
 
 ## Design decision
@@ -39,3 +39,4 @@ None for configure.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
+| 2026-12-03 | Stories linked: US-013 | /stories |

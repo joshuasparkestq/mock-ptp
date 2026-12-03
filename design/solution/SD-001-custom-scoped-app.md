@@ -5,7 +5,7 @@ area: platform-fit
 fit: customise
 status: agreed
 requirements: [REQ-010]
-stories: []
+stories: [US-001]
 ---
 
 ## Design decision
@@ -46,3 +46,4 @@ Low. The app extends Task and uses Flow Designer, SLAs, Service Portal and repor
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
+| 2026-12-03 | Stories linked: US-001 | /stories |

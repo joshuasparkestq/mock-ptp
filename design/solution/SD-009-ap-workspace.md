@@ -5,7 +5,7 @@ area: experience
 fit: configure
 status: agreed
 requirements: [REQ-009]
-stories: []
+stories: [US-011]
 ---
 
 ## Design decision
@@ -36,3 +36,4 @@ None for configure.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
+| 2026-12-03 | Stories linked: US-011 | /stories |

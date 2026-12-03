@@ -5,7 +5,7 @@ area: roles-access
 fit: configure
 status: agreed
 requirements: [REQ-004, REQ-008, REQ-009]
-stories: []
+stories: [US-010, US-012]
 ---
 
 ## Design decision
@@ -40,3 +40,4 @@ None for configure.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
+| 2026-12-03 | Stories linked: US-010, US-012 | /stories |
