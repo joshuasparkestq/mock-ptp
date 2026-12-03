@@ -5,7 +5,7 @@ status: agreed
 priority: must
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:22:10
 decisions: []
-design: []
+design: [SD-001]
 ---
 
 ## Statement
@@ -25,3 +25,4 @@ Stated by the platform owner as a design constraint.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:22:10 |
+| 2026-12-03 | Design linked: SD-001 | /design |

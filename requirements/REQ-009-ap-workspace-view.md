@@ -5,7 +5,7 @@ status: agreed
 priority: must
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:20:30
 decisions: []
-design: []
+design: [SD-009, SD-010]
 ---
 
 ## Statement
@@ -25,3 +25,4 @@ Stated by the AP lead.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:20:30 |
+| 2026-12-03 | Design linked: SD-009, SD-010 | /design |

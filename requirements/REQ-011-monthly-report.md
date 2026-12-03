@@ -5,7 +5,7 @@ status: changed
 priority: tbc
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:23:40
 decisions: []
-design: []
+design: [SD-002, SD-011]
 ---
 
 ## Statement
@@ -29,3 +29,4 @@ Stated by the finance controller. Weekly frequency for the first quarter after g
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:23:40 |
 | 2026-12-08 | Frequency changed: old monthly, new weekly for the first quarter after go-live then monthly | inputs/meetings/2026-12-08-ptp-follow-up.md#00:10:30 |
+| 2026-12-03 | Design linked: SD-002, SD-011 | /design |

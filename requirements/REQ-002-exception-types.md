@@ -5,7 +5,7 @@ status: changed
 priority: tbc
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:07:20
 decisions: []
-design: []
+design: [SD-002, SD-003]
 ---
 
 ## Statement
@@ -29,3 +29,4 @@ These are the exception types the procurement manager sees today. Tax code misma
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:07:20 |
 | 2026-12-08 | Exception types changed: old five types, new six types (tax code mismatch added) | inputs/meetings/2026-12-08-ptp-follow-up.md#00:06:20 |
 | 2026-12-08 | Open question on type in the event answered | inputs/meetings/2026-12-08-ptp-follow-up.md#00:04:05 |
+| 2026-12-03 | Design linked: SD-002, SD-003 | /design |

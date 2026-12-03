@@ -5,7 +5,7 @@ status: agreed
 priority: must
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:14:05
 decisions: [DEC-002]
-design: []
+design: [SD-004]
 ---
 
 ## Statement
@@ -26,3 +26,4 @@ Stated by the finance controller as a payment control.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:14:05 |
+| 2026-12-03 | Design linked: SD-004 | /design |

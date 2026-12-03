@@ -5,7 +5,7 @@ status: agreed
 priority: tbc
 source: inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:03:12
 decisions: [DEC-001]
-design: []
+design: [SD-002, SD-003]
 ---
 
 ## Statement
@@ -28,3 +28,4 @@ Today exceptions sit in a shared mailbox and a spreadsheet, copied by hand and c
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:03:12 |
 | 2026-12-08 | Open question on event content answered | inputs/meetings/2026-12-08-ptp-follow-up.md#00:04:05 |
+| 2026-12-03 | Design linked: SD-002, SD-003 | /design |
