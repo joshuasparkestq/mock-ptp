@@ -2,7 +2,7 @@
 id: EP-001
 title: Capture invoice exceptions from the ERP
 status: agreed
-spm_number:
+spm_number: EPIC0010002
 ---
 
 ## Outcome

@@ -2,7 +2,7 @@
 id: EP-002
 title: Route and resolve exceptions
 status: agreed
-spm_number:
+spm_number: EPIC0010003
 ---
 
 ## Outcome
