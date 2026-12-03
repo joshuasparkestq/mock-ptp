@@ -18,7 +18,7 @@ Today exceptions sit in a shared mailbox and a spreadsheet, copied by hand and c
 
 ## Open questions
 
-- Event format and content to be confirmed (ACT-001).
+- Answered: each ERP event carries invoice number, purchase order number, supplier, exception type and variance amount (follow-up 1, 00:04:05). Transport and message format are not stated.
 - Which data from the event must appear on the case is not stated.
 - Priority not stated in the workshop. Confirm must or should.
 
@@ -27,3 +27,4 @@ Today exceptions sit in a shared mailbox and a spreadsheet, copied by hand and c
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-03 | Created | inputs/meetings/2026-12-01-ptp-invoice-exceptions-workshop.md#00:03:12 |
+| 2026-12-08 | Open question on event content answered | inputs/meetings/2026-12-08-ptp-follow-up.md#00:04:05 |
