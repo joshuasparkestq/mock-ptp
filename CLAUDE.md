@@ -69,7 +69,21 @@ File names: `<ID>-<short-slug>.md`, for example `REQ-004-duplicate-hold.md`. Tem
 
 ## Instance
 
-No ServiceNow instance is connected in this mock. Where a skill would check the instance, record the point as "to verify on instance". When a developer instance is connected, add its name and access method here.
+| Item | Value |
+| --- | --- |
+| Instance | IMA2, `https://imapartnersdemo2.service-now.com` (TQ IMA demo instance) |
+| Release | Australia (build tag `glide-australia-02-11-2026__patch5`, read 2026-12-03) |
+| Access | ServiceNow SDK, credential alias `dev` (OAuth) |
+| Vendor prefix | `imap` (custom app scopes take the form `x_imap_<name>`) |
+| Read | `now-sdk query <table> --auth dev -q "<encoded query>"` |
+
+Rules for the instance:
+
+- Reads are allowed at any time. Use `now-sdk query` only. Do not use `now-sdk exec`: it runs scripts and can change data.
+- Anything that writes to IMA2 (install, deploy, script) needs the user's approval for that run, and is built from main only.
+- Stay inside the app scope. No global changes.
+- When a record relies on something read from the instance, cite it as `instance: IMA2 <table> <query>, read yyyy-mm-dd`.
+- If a read fails, record the point as "to verify on instance" and carry on.
 
 ## Guardrails
 

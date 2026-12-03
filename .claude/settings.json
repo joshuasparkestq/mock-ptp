@@ -12,7 +12,8 @@
       "Bash(git commit *)",
       "Bash(git tag *)",
       "Bash(python3 tools/trace.py)",
-      "Bash(pandoc *)"
+      "Bash(pandoc *)",
+      "Bash(now-sdk query *)"
     ]
   }
 }
