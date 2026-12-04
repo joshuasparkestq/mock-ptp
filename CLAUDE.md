@@ -64,7 +64,8 @@ File names: `<ID>-<short-slug>.md`, for example `REQ-004-duplicate-hold.md`. Tem
 | `/ingest <file>` | Turns a transcript, email or note into draft decisions, requirements and actions on a branch |
 | `/design [REQ IDs]` | Drafts solution design records for requirements that have none |
 | `/stories [SD IDs]` | Writes stories with acceptance criteria for design records that have none |
-| `/publish-stories` | Dry run: writes SPM Table API payloads for stories on main to out/spm/ |
+| `/publish-stories` | Publishes epics and stories on main to SPM on IMA2, with approval per run, and writes SPM numbers back |
+| `/build <US IDs>` | Writes Fluent code and ATF tests for stories on main in build/ and builds locally; installs to IMA2 only after merge and approval |
 | `/render [sdd\|requirements\|traceability\|all]` | Generates documents in docs/ from main |
 
 ## Instance

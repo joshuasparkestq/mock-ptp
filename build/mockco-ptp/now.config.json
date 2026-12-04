@@ -1,0 +1,6 @@
+{
+    "scope": "x_imap_mockco_ptp",
+    "scopeId": "64c577e7fb6b46a994361106a99803a2",
+    "name": "Mockco PTP invoice exceptions",
+    "tsconfigPath": "./src/server/tsconfig.json"
+}

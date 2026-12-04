@@ -1,0 +1,6 @@
+{
+    "scope": "x_imap_mock_erp",
+    "scopeId": "4d3542c39bd647d0a89336abebd83016",
+    "name": "Mock ERP",
+    "tsconfigPath": "./src/server/tsconfig.json"
+}
