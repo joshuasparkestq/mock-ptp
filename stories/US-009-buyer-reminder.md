@@ -5,7 +5,7 @@ epic: EP-004
 status: agreed
 requirements: [REQ-012]
 design: [SD-007, SD-008]
-spm_number:
+spm_number: STRY0010026
 ---
 
 ## Story

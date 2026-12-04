@@ -2,7 +2,7 @@
 id: EP-003
 title: Control payment on exceptions
 status: agreed
-spm_number:
+spm_number: EPIC0010004
 ---
 
 ## Outcome
