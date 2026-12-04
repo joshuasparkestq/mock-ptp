@@ -5,6 +5,18 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    'acl-exception-api': {
+                        table: 'sys_security_acl'
+                        id: '5b157a8898d44b7b98d7a895f41a0bbe'
+                    }
+                    'api-exception': {
+                        table: 'sys_ws_definition'
+                        id: '94d9f733da5f43f7affa0f4e48c4a6b5'
+                    }
+                    'api-exception-post': {
+                        table: 'sys_ws_operation'
+                        id: 'dbe659750b3b41499380d31b427e52dd'
+                    }
                     'atf-suite-mockco-ptp': {
                         table: 'sys_atf_test_suite'
                         id: '363ead583307417b8b2721a780e1c2a5'
@@ -41,6 +53,18 @@ declare global {
                         table: 'sys_atf_step'
                         id: '063b32eb25e740e9b48cde20181133b1'
                     }
+                    'atf-us-003': {
+                        table: 'sys_atf_test'
+                        id: '9076514fd07e478c9a8401de8eb2f182'
+                    }
+                    'atf-us-003-ac1-ac2-ac3': {
+                        table: 'sys_atf_step'
+                        id: 'd6331e94f62c4279bcb3f7619c93686b'
+                    }
+                    'atf-us-003-user': {
+                        table: 'sys_atf_step'
+                        id: '256a6a36b3fd41d78194e6bf704e5390'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '5558c461a2e94056bd95308ec26d27c6'
@@ -48,6 +72,14 @@ declare global {
                     package_json: {
                         table: 'sys_module'
                         id: '8aba3e4ceffa4933a4e46125d4602c41'
+                    }
+                    'si-exception-event-service': {
+                        table: 'sys_script_include'
+                        id: '5207772efb4b452fa0dd58b2618d63cf'
+                    }
+                    src_server_ExceptionEventService_server_js: {
+                        table: 'sys_module'
+                        id: 'c243e1d16420462cbb4c767f0d6a4c45'
                     }
                 }
                 composite: [
@@ -65,6 +97,14 @@ declare global {
                         key: {
                             document_key: '9b2c4ab27d6d4fff8c5be02b07436ce2'
                             variable: '52ed1e5b5360220002c6435723dc3421'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: '07425bdb3b54432cb03aff47deabc7be'
+                        key: {
+                            document_key: '256a6a36b3fd41d78194e6bf704e5390'
+                            variable: '6f69fc4aff6433008d3f5d9ad53bf18c'
                         }
                     },
                     {
@@ -259,6 +299,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_variable_value'
+                        id: '366579f312a9408da6978ab14dddd751'
+                        key: {
+                            document_key: '256a6a36b3fd41d78194e6bf704e5390'
+                            variable: '1778a7480f20101091d0f00c97767e03'
+                        }
+                    },
+                    {
                         table: 'sys_number'
                         id: '3753979711d6451382e787d0e2743f93'
                         key: {
@@ -272,6 +320,13 @@ declare global {
                         key: {
                             document_key: 'f3aeaf188e344f38a88c2ec8bbdf568f'
                             variable: '42f2564b73031300440211d8faf6a777'
+                        }
+                    },
+                    {
+                        table: 'sys_user_role'
+                        id: '383c65cc58654d15a3d0fb49a997b3cf'
+                        key: {
+                            name: 'x_imap_mockco_ptp.integration'
                         }
                     },
                     {
@@ -354,6 +409,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_variable_value'
+                        id: '583df5e83e274f75af8b1bee3bc2a95b'
+                        key: {
+                            document_key: 'd6331e94f62c4279bcb3f7619c93686b'
+                            variable: '989d9e235324220002c6435723dc3484'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '5b034fd519954257a2bd3efa45d35c41'
                         key: {
@@ -429,6 +492,22 @@ declare global {
                         key: {
                             document_key: '2fda4dcc66cf43c1b4bb459fb1046b6d'
                             variable: 'e6e3c7535320220002c6435723dc3496'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: '6aff5883631d4c598093f29080426eab'
+                        key: {
+                            document_key: '256a6a36b3fd41d78194e6bf704e5390'
+                            variable: '1985e0ceff2433008d3f5d9ad53bf1ba'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: '6dc30f603cc94d25841fef00273b2108'
+                        key: {
+                            document_key: 'd6331e94f62c4279bcb3f7619c93686b'
+                            variable: '42f2564b73031300440211d8faf6a777'
                         }
                     },
                     {
@@ -508,6 +587,14 @@ declare global {
                             value: 'none'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: '80a3eeb5736f422e8396686435fab421'
+                        key: {
+                            document_key: '256a6a36b3fd41d78194e6bf704e5390'
+                            variable: '8c07aba5ff6033008d3f5d9ad53bf13b'
                         }
                     },
                     {
@@ -696,6 +783,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'b289803bb0f54341b3bae08f9dd8f766'
+                        key: {
+                            sys_security_acl: '5b157a8898d44b7b98d7a895f41a0bbe'
+                            sys_user_role: {
+                                id: '383c65cc58654d15a3d0fb49a997b3cf'
+                                key: {
+                                    name: 'x_imap_mockco_ptp.integration'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'b3f114c988e34a2c873d6d13b6b35d6d'
                         key: {
@@ -723,6 +823,22 @@ declare global {
                         key: {
                             name: 'x_imap_mockco_ptp_exception'
                             element: 'erp_hold_state'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: 'b57aeb0eb69f4fcea2530e6ffeb85588'
+                        key: {
+                            document_key: '256a6a36b3fd41d78194e6bf704e5390'
+                            variable: '98c44875ffa033008d3f5d9ad53bf1fa'
+                        }
+                    },
+                    {
+                        table: 'sys_atf_test_suite_test'
+                        id: 'b7fde6ff10634ec79024f7460d59fbc2'
+                        key: {
+                            test_suite: '363ead583307417b8b2721a780e1c2a5'
+                            test: '9076514fd07e478c9a8401de8eb2f182'
                         }
                     },
                     {
@@ -876,6 +992,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_variable_value'
+                        id: 'e0bba0f5a43b4149ab8ff3a068f1defb'
+                        key: {
+                            document_key: '256a6a36b3fd41d78194e6bf704e5390'
+                            variable: 'b27b2b29ff6033008d3f5d9ad53bf164'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'e0bf33e60deb451b94a7949e76c66b8f'
                         key: {
@@ -903,6 +1027,15 @@ declare global {
                         key: {
                             document_key: 'ef80ca3404a94dde875c15b4f1b011f8'
                             variable: 'b27b2b29ff6033008d3f5d9ad53bf164'
+                        }
+                    },
+                    {
+                        table: 'sys_element_mapping'
+                        id: 'e4516acaf01f4724af9fc5ea3f52bb91'
+                        key: {
+                            id: 'd6331e94f62c4279bcb3f7619c93686b'
+                            table: 'var__m_atf_input_variable_41de4a935332120028bc29cac2dc349a'
+                            field: 'script'
                         }
                     },
                     {
@@ -957,6 +1090,14 @@ declare global {
                         key: {
                             name: 'x_imap_mockco_ptp_exception'
                             element: 'exception_type'
+                        }
+                    },
+                    {
+                        table: 'sys_variable_value'
+                        id: 'f32991de03a84b16adaf1d7a1a9a4863'
+                        key: {
+                            document_key: '256a6a36b3fd41d78194e6bf704e5390'
+                            variable: 'ff06ab840f20101091d0f00c97767e6d'
                         }
                     },
                     {
