@@ -22,10 +22,13 @@ One entry per install to IMA2. Newest first. Each install is built from main and
 
 Source: instance: IMA2 sys_user_role, sys_ws_definition, sys_ws_operation, sys_security_acl, sys_security_acl_role, sys_script_include, sys_rest_message, sys_script, sys_properties, sys_atf_test, sys_atf_test_suite_test, read 2026-12-04.
 
+### Live check, US-015 to US-003
+
+After a person set up the integration user, basic auth profile and property, one match exception was created on MINV-1001 (price mismatch, 42.50) with an approved script ([execution history](https://imapartnersdemo2.service-now.com/sys_script_execution_history.do?sys_id=62e5eb043bc5d790a8f55cd643e45a09), [rollback](https://imapartnersdemo2.service-now.com/sys_rollback_context.do?sys_id=eae527043bc5d790a8f55cd643e45a07)). The mock posted the event, set event status sent and stored case number IEX0001001. The case holds MINV-1001, MPO-2001, Mock Supplier A, price mismatch and 42.50, and was created by mockco.ptp.integration. Instance: IMA2 x_imap_mock_erp_match_exception sys_id=2ee5eb043bc5d790a8f55cd643e45a19 and x_imap_mockco_ptp_exception number=IEX0001001, read 2026-12-04.
+
 ### Not done
 
 - ATF suites not run: `sn_atf.schedule.enabled` is still false.
-- Setup by a person (build/README.md): integration user, basic auth profile, property value. Until then every mock event is refused and shows event status failed.
 - Mock ERP table ACLs (ACT-003).
 
 ## 2026-12-04: first install of both apps
