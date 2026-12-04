@@ -5,7 +5,7 @@ status: agreed
 priority: must
 source: inputs/manual/2026-12-04-mock-erp.md
 decisions: [DEC-004]
-design: []
+design: [SD-012, SD-013, SD-014]
 ---
 
 ## Statement
@@ -27,3 +27,4 @@ The ERP stories can be built and tested end to end before Mockco confirms its in
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-04 | Created | inputs/manual/2026-12-04-mock-erp.md |
+| 2026-12-04 | Design linked: SD-012, SD-013, SD-014 | /design |
