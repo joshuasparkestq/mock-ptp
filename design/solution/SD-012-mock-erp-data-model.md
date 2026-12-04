@@ -5,7 +5,7 @@ area: data-model
 fit: customise
 status: agreed
 requirements: [REQ-013]
-stories: []
+stories: [US-014]
 ---
 
 ## Design decision
@@ -45,3 +45,4 @@ Low. Throwaway app in its own scope. Remove before any production use.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-04 | Created | /design |
+| 2026-12-04 | Stories linked: US-014 | /stories |

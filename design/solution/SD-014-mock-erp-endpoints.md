@@ -5,7 +5,7 @@ area: integrations
 fit: customise
 status: agreed
 requirements: [REQ-013]
-stories: []
+stories: [US-016, US-017]
 ---
 
 ## Design decision
@@ -40,3 +40,4 @@ Low. Scripts in the mock scope.
 | Date | Change | Source |
 | --- | --- | --- |
 | 2026-12-04 | Created | /design |
+| 2026-12-04 | Stories linked: US-016, US-017 | /stories |
