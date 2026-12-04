@@ -2,7 +2,7 @@
 id: EP-006
 title: Mock ERP for build and test
 status: agreed
-spm_number:
+spm_number: EPIC0010007
 ---
 
 ## Outcome
