@@ -59,7 +59,7 @@ export const us002Test = Test(
         while (gr.next()) out.push(gr.getValue('value'));
         return out.join(',');
     }
-    assertEqual({ name: 'AC2 exception types', shouldbe: 'price_mismatch,quantity_mismatch,missing_goods_receipt,missing_purchase_order,suspected_duplicate,tax_code_mismatch', value: values('exception_type') });
+    assertEqual({ name: 'AC2 exception types', shouldbe: 'price_mismatch,quantity_mismatch,missing_goods_receipt,missing_purchase_order,suspected_duplicate,tax_code_mismatch,blocked_supplier', value: values('exception_type') });
     assertEqual({ name: 'AC3 ERP hold states', shouldbe: 'none,hold_requested,held,hold_failed,release_requested,released', value: values('erp_hold_state') });
     var d = new GlideRecord('sys_dictionary');
     d.addQuery('name', 'x_imap_mockco_ptp_exception');

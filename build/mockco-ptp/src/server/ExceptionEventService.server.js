@@ -15,6 +15,8 @@ ExceptionEventService.prototype = {
         missing_purchase_order: 'missing_purchase_order',
         suspected_duplicate: 'suspected_duplicate',
         tax_code_mismatch: 'tax_code_mismatch',
+        // ERP code for blocked supplier not yet known (SD-003 open questions).
+        blocked_supplier: 'blocked_supplier',
     },
 
     // Returns { ok: true, number, sys_id } or { ok: false, error }.

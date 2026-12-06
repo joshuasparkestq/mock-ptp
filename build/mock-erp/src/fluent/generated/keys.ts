@@ -1289,6 +1289,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '9a9ceae712df4440ab75ac4c7eadfaa9'
+                        key: {
+                            name: 'x_imap_mock_erp_match_exception'
+                            element: 'exception_type'
+                            value: 'blocked_supplier'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '9bbd3d4c6bd347b98dac6bf5d0a2f24a'
                         key: {

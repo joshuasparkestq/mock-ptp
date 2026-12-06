@@ -25,7 +25,7 @@ export const us003Test = Test(
             script: `
 (function (outputs, steps, params, stepResult, assertEqual) {
     var svc = new x_imap_mockco_ptp.ExceptionEventService();
-    var types = ['price_mismatch', 'quantity_mismatch', 'missing_goods_receipt', 'missing_purchase_order', 'suspected_duplicate', 'tax_code_mismatch'];
+    var types = ['price_mismatch', 'quantity_mismatch', 'missing_goods_receipt', 'missing_purchase_order', 'suspected_duplicate', 'tax_code_mismatch', 'blocked_supplier'];
     for (var i = 0; i < types.length; i++) {
         var inv = 'ATF-INV-003-' + i;
         var r = svc.createFromEvent({ invoice_number: inv, po_number: 'ATF-PO-003', supplier: 'ATF Supplier', exception_type: types[i], variance_amount: '12.50' });

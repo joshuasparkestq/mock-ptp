@@ -116,6 +116,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '0e2f43925b10492aae44aafbd3a14656'
+                        key: {
+                            name: 'x_imap_mockco_ptp_exception'
+                            element: 'exception_type'
+                            value: 'blocked_supplier'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '0f6a3096843945a8b78844fcaa5304b9'
                         key: {
