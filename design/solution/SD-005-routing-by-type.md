@@ -33,6 +33,7 @@ None for configure.
 - How buyer and requester are found: the event carries a PO number only.
 - Group names and members for AP, procurement and the tax team.
 - Fallback when no buyer or requester is found.
+- Who works blocked supplier cases (REQ-003, ACT-004). Until it is known, the decision table has no row for blocked supplier and those cases stay unassigned.
 
 ## Change history
 
@@ -40,3 +41,4 @@ None for configure.
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
 | 2026-12-03 | Stories linked: US-006 | /stories |
+| 2026-12-10 | Open question added: routing for blocked supplier | inputs/meetings/2026-12-10-ptp-follow-up-2.md#00:03:50 |

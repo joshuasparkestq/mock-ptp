@@ -3,7 +3,7 @@ id: SD-002
 title: Exception case table extends Task
 area: data-model
 fit: customise
-status: agreed
+status: changed
 requirements: [REQ-001, REQ-002, REQ-003, REQ-011]
 stories: [US-002]
 ---
@@ -20,7 +20,7 @@ One table, `x_imap_mockco_ptp_exception` (Invoice exception), extends Task. Each
 | invoice_number | field | String. From the event. |
 | po_number | field | String. From the event. |
 | supplier | field | String. From the event. No supplier master in scope yet. |
-| exception_type | field | Choice: price mismatch, quantity mismatch, missing goods receipt, missing purchase order, suspected duplicate, tax code mismatch |
+| exception_type | field | Choice: price mismatch, quantity mismatch, missing goods receipt, missing purchase order, suspected duplicate, tax code mismatch, blocked supplier |
 | variance_amount | field | Currency, GBP. From the event. |
 | services_po | field | True/false. Drives routing in SD-005. Source not yet known. |
 | erp_hold_state | field | Choice: none, hold requested, held, hold failed, release requested, released |
@@ -49,3 +49,4 @@ Low. Custom table in the app scope. Re-test forms and lists if Task changes in a
 | --- | --- | --- |
 | 2026-12-03 | Created | /design |
 | 2026-12-03 | Stories linked: US-002 | /stories |
+| 2026-12-10 | exception_type choices changed: old six values, new seven (blocked supplier added) | inputs/meetings/2026-12-10-ptp-follow-up-2.md#00:01:30 |
