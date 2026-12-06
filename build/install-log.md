@@ -2,6 +2,35 @@
 
 One entry per install to IMA2. Newest first. Each install is built from main and approved by the user for that run.
 
+## 2026-12-04: ERP event flow (US-003, US-015)
+
+| Item | x_imap_mockco_ptp | x_imap_mock_erp |
+| --- | --- | --- |
+| Version | 0.0.1 (reinstall) | 0.0.1 (reinstall) |
+| Commit on main | 58c787c | 58c787c |
+| Stories | US-003 | US-015 |
+| Rollback | [7e042b04](https://imapartnersdemo2.service-now.com/sys_rollback_context.do?sys_id=7e042b043b8dd7909eb373c5e4e45a65) | [9f246b4c](https://imapartnersdemo2.service-now.com/sys_rollback_context.do?sys_id=9f246b4c3b45d790a8f55cd643e45add) |
+
+### Checked on the instance
+
+- Role `x_imap_mockco_ptp.integration` exists (sys_id 383c65cc58654d15a3d0fb49a997b3cf).
+- `POST /api/x_imap_mockco_ptp/exception` is active and enforces the REST endpoint ACL "x_imap_mockco_ptp exception API", which grants the integration role only.
+- Script includes `ExceptionEventService` and `MockErpEventSender` are active.
+- REST message "Mockco PTP exception event" points at IMA2. Business rule "Send exception event" runs async on insert of a match exception.
+- Property `x_imap_mock_erp.event_auth_profile` exists and is empty.
+- ATF tests US-003 and US-015 sit in their app suites.
+
+Source: instance: IMA2 sys_user_role, sys_ws_definition, sys_ws_operation, sys_security_acl, sys_security_acl_role, sys_script_include, sys_rest_message, sys_script, sys_properties, sys_atf_test, sys_atf_test_suite_test, read 2026-12-04.
+
+### Live check, US-015 to US-003
+
+After a person set up the integration user, basic auth profile and property, one match exception was created on MINV-1001 (price mismatch, 42.50) with an approved script ([execution history](https://imapartnersdemo2.service-now.com/sys_script_execution_history.do?sys_id=62e5eb043bc5d790a8f55cd643e45a09), [rollback](https://imapartnersdemo2.service-now.com/sys_rollback_context.do?sys_id=eae527043bc5d790a8f55cd643e45a07)). The mock posted the event, set event status sent and stored case number IEX0001001. The case holds MINV-1001, MPO-2001, Mock Supplier A, price mismatch and 42.50, and was created by mockco.ptp.integration. Instance: IMA2 x_imap_mock_erp_match_exception sys_id=2ee5eb043bc5d790a8f55cd643e45a19 and x_imap_mockco_ptp_exception number=IEX0001001, read 2026-12-04.
+
+### Not done
+
+- ATF suites not run: `sn_atf.schedule.enabled` is still false.
+- Mock ERP table ACLs (ACT-003).
+
 ## 2026-12-04: first install of both apps
 
 | Item | x_imap_mockco_ptp | x_imap_mock_erp |
