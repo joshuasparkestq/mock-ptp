@@ -89,6 +89,8 @@ export const x_imap_mock_erp_match_exception = Table({
                 missing_purchase_order: { label: 'Missing purchase order', sequence: 40 },
                 suspected_duplicate: { label: 'Suspected duplicate', sequence: 50 },
                 tax_code_mismatch: { label: 'Tax code mismatch', sequence: 60 },
+                // Added from follow-up 2 (REQ-002 changed, SD-002/SD-012 changed).
+                blocked_supplier: { label: 'Blocked supplier', sequence: 70 },
             },
         }),
         variance_amount: GenericColumn({ columnType: 'currency', label: 'Variance amount (GBP)' }),
