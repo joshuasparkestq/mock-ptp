@@ -2,6 +2,29 @@
 
 One entry per install to IMA2. Newest first. Each install is built from main and approved by the user for that run.
 
+## 2026-12-10: blocked supplier exception type (change example)
+
+| Item | x_imap_mockco_ptp | x_imap_mock_erp |
+| --- | --- | --- |
+| Version | 0.0.1 (reinstall) | 0.0.1 (reinstall) |
+| Commit on main | 2a45a48 | 2a45a48 |
+| Stories | US-002, US-003 | US-014 |
+| Rollback | [ba2e1364](https://imapartnersdemo2.service-now.com/sys_rollback_context.do?sys_id=ba2e13643b8d9310a8f55cd643e45ab5) | [f35e1b24](https://imapartnersdemo2.service-now.com/sys_rollback_context.do?sys_id=f35e1b243b01d310a8f55cd643e45ad5) |
+
+Change path: inputs/meetings/2026-12-10-ptp-follow-up-2.md#00:01:30, REQ-002 (PR #18), SD-002, SD-003, SD-012 (PR #19), US-002, US-003, US-006, US-014 (PR #20), SPM update of STRY0010019, STRY0010020, STRY0010023, STRY0010034, code (PR #21).
+
+### Checked on the instance
+
+- Choice `blocked_supplier` (Blocked supplier, sequence 70, active) exists on `x_imap_mockco_ptp_exception.exception_type` and `x_imap_mock_erp_match_exception.exception_type`.
+- `ExceptionEventService` maps `blocked_supplier`.
+
+Source: instance: IMA2 sys_choice element=exception_type^value=blocked_supplier and sys_script_include api_name=x_imap_mockco_ptp.ExceptionEventService, read 2026-12-10.
+
+### Not done
+
+- ATF suites not run: `sn_atf.schedule.enabled` is still false.
+- No live blocked supplier event sent yet.
+
 ## 2026-12-04: ERP event flow (US-003, US-015)
 
 | Item | x_imap_mockco_ptp | x_imap_mock_erp |
