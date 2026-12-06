@@ -23,6 +23,7 @@ Stated by the AP lead as the current ownership of each exception type. Services 
 - What happens if no buyer or requester can be found is not stated.
 - How a services purchase order is identified is not stated. The ERP event does not carry purchase order type (follow-up 1, 00:04:05).
 - Which group represents the tax team is not stated.
+- Who works blocked supplier cases is not stated. The AP lead will check with the supplier master data team (follow-up 2, 00:03:50, ACT-004).
 - Priority not stated in the workshop. Confirm must or should.
 
 ## Change history
@@ -33,3 +34,4 @@ Stated by the AP lead as the current ownership of each exception type. Services 
 | 2026-12-08 | Routing changed: added tax code mismatch to tax team | inputs/meetings/2026-12-08-ptp-follow-up.md#00:06:20 |
 | 2026-12-08 | Routing changed: old missing goods receipt to requester, new to buyer on a services purchase order | inputs/meetings/2026-12-08-ptp-follow-up.md#00:08:45 |
 | 2026-12-03 | Design linked: SD-002, SD-005 | /design |
+| 2026-12-10 | Open question added: routing for blocked supplier (new type in REQ-002) | inputs/meetings/2026-12-10-ptp-follow-up-2.md#00:03:50 |
