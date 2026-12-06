@@ -29,6 +29,7 @@ UK English. Short sentences. Plain business language for the persona who will us
 
 | Prefix | Record | Folder |
 | --- | --- | --- |
+| PRC | Process (step lists and links; Miro is master) | design/process/ |
 | DEC | Decision | decisions/ |
 | ACT | Action | actions/ |
 | REQ | Requirement | requirements/ |
